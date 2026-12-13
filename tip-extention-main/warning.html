@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Warning — CyberGuard Pro</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%; background: #050a14;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #e2e8f0;
+    }
+    body {
+      display: flex; align-items: center; justify-content: center;
+      padding: 24px; min-height: 100vh;
+    }
+    .card {
+      background: #0d1525;
+      border: 1.5px solid rgba(239,68,68,0.4);
+      border-radius: 20px;
+      padding: 48px 44px;
+      max-width: 580px; width: 100%;
+      text-align: center;
+      box-shadow: 0 0 80px rgba(239,68,68,0.1), 0 24px 64px rgba(0,0,0,0.6);
+      animation: cardIn 0.5s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    @keyframes cardIn { from { transform: translateY(30px) scale(0.95); opacity:0; } }
+
+    .icon { font-size: 64px; margin-bottom: 20px; display: block;
+      animation: shake 0.5s 0.3s ease-in-out; }
+    @keyframes shake {
+      0%,100%{transform:rotate(0)} 25%{transform:rotate(-5deg)} 75%{transform:rotate(5deg)}
+    }
+    h1 { font-size: 26px; font-weight: 800; color: #ef4444;
+      letter-spacing: -0.5px; margin-bottom: 10px; }
+    .subtitle { color: #94a3b8; font-size: 14px; line-height: 1.6; margin-bottom: 28px; }
+
+    .info-box {
+      background: #0a0f1e;
+      border: 1px solid rgba(239,68,68,0.25);
+      border-radius: 12px; padding: 20px;
+      margin-bottom: 24px; text-align: left;
+    }
+    .info-row { display: flex; gap: 10px; margin-bottom: 10px; }
+    .info-row:last-child { margin-bottom: 0; }
+    .info-key { font-size: 11px; font-weight: 700; color: #ef4444;
+      text-transform: uppercase; letter-spacing: 0.5px;
+      min-width: 80px; padding-top: 1px; flex-shrink: 0; }
+    .info-val { font-size: 13px; color: #cbd5e1; word-break: break-all; line-height: 1.5; }
+
+    .bullets {
+      background: rgba(239,68,68,0.07);
+      border: 1px solid rgba(239,68,68,0.15);
+      border-radius: 10px; padding: 16px 20px;
+      margin-bottom: 28px; text-align: left;
+    }
+    .bullets h3 { font-size: 12px; font-weight: 700; color: #f87171;
+      text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px; }
+    .bullets ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    .bullets li { font-size: 13px; color: #94a3b8; display: flex; gap: 8px; align-items: flex-start; }
+    .bullets li::before { content: "→"; color: #f87171; flex-shrink: 0; }
+
+    .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      padding: 13px 28px; border: none; border-radius: 10px;
+      font-size: 14px; font-weight: 700; cursor: pointer;
+      transition: all 0.15s; text-decoration: none; display: inline-block;
+    }
+    .btn-back { background: #22c55e; color: #fff; }
+    .btn-back:hover { background: #16a34a; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(34,197,94,0.3); }
+    .btn-proceed { background: transparent; color: #64748b;
+      border: 1px solid rgba(100,116,139,0.3); }
+    .btn-proceed:hover { color: #94a3b8; border-color: rgba(100,116,139,0.5); }
+
+    .footer-note { margin-top: 28px; padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      font-size: 12px; color: #334155; }
+    .progress {
+      height: 3px; background: rgba(239,68,68,0.15);
+      border-radius: 2px; margin-bottom: 28px; overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%; background: #ef4444; border-radius: 2px;
+      width: 100%;
+      animation: drain 15s linear forwards;
+    }
+    @keyframes drain { to { width: 0%; } }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="icon">🚨</span>
+    <h1>Dangerous Website Detected</h1>
+    <p class="subtitle">
+      CyberGuard Pro has flagged this site as a potential security threat.<br>
+      We strongly recommend you go back to safety.
+    </p>
+
+    <div class="progress"><div class="progress-bar"></div></div>
+
+    <div class="info-box">
+      <div class="info-row">
+        <div class="info-key">Website</div>
+        <div class="info-val" id="blocked-domain">—</div>
+      </div>
+      <div class="info-row">
+        <div class="info-key">Threat</div>
+        <div class="info-val" id="threat-type">—</div>
+      </div>
+      <div class="info-row">
+        <div class="info-key">Risk</div>
+        <div class="info-val" id="threat-desc">—</div>
+      </div>
+    </div>
+
+    <div class="bullets">
+      <h3>This site may contain</h3>
+      <ul>
+        <li>Malicious software that steals data or damages your device</li>
+        <li>Phishing pages designed to capture your passwords</li>
+        <li>Unwanted software installed without your consent</li>
+        <li>Social engineering attacks targeting your personal info</li>
+      </ul>
+    </div>
+
+    <div class="btns">
+      <button class="btn btn-back" id="btn-back">← Go Back to Safety</button>
+      <button class="btn btn-proceed" id="btn-proceed">I Understand the Risk</button>
+    </div>
+
+    <div class="footer-note">Protected by CyberGuard Pro v2.0</div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const blocked = params.get("blocked") || "";
+    const type = params.get("type") || "Unknown Threat";
+    const desc = params.get("desc") || "A security threat was detected on this page.";
+
+    let domain = "Unknown";
+    try { domain = new URL(decodeURIComponent(blocked)).hostname; } catch {}
+
+    document.getElementById("blocked-domain").textContent = domain;
+    document.getElementById("threat-type").textContent = type.replace(/_/g, " ");
+    document.getElementById("threat-desc").textContent = decodeURIComponent(desc);
+
+    document.getElementById("btn-back").onclick = () => window.history.back();
+    document.getElementById("btn-proceed").onclick = () => {
+      if (confirm("⚠️ This site has been flagged as dangerous. Are you absolutely sure you want to continue?")) {
+        if (blocked) window.location.href = decodeURIComponent(blocked);
+        else window.history.back();
+      }
+    };
+  </script>
+</body>
+</html>
