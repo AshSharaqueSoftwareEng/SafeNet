@@ -1,0 +1,59 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/_82ad035c._.js",
+        "server/edge/chunks/[root-of-the-server]__dc15d093._.js",
+        "server/edge/chunks/edge-wrapper_fb905aa2.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/admin/:path*{(\\\\.json)}?",
+          "originalSource": "/admin/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/dashboard/:path*{(\\\\.json)}?",
+          "originalSource": "/dashboard/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/organizations/:path*{(\\\\.json)}?",
+          "originalSource": "/organizations/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/subscription/:path*{(\\\\.json)}?",
+          "originalSource": "/subscription/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/billing/:path*{(\\\\.json)}?",
+          "originalSource": "/billing/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/supervisor/:path*{(\\\\.json)}?",
+          "originalSource": "/supervisor/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/student/:path*{(\\\\.json)}?",
+          "originalSource": "/student/:path*"
+        },
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/login{(\\\\.json)}?",
+          "originalSource": "/login"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "aNa2d1zE1Uq3rK6l/KCO4Z4ejd9wx4mvpILhuGVJwCM=",
+        "__NEXT_PREVIEW_MODE_ID": "cabb71fac34979552d9c961b3b710d97",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "3a6bc5e420a71ebd59e202b9786a1dc9b37890bec4a6a35edf3b464aa89cb2b1",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "502bbfb3f857b1b202c0ec2976a01e2daa6db535e29df27b4a5ffd99e5677313"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}
