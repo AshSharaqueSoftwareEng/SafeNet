@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["file:///D:/Safenet/client-main/src/app/admin/organization/loading.tsx"],"sourcesContent":["import { AdminPageLoading } from \"@/components/admin/AdminRouteLoading\";\n\nexport default function OrganizationLoading() {\n  return <AdminPageLoading />;\n}\n"],"names":[],"mappings":";;;;AAAA;;;AAEe,SAAS;IACtB,qBAAO,8OAAC,gJAAA,CAAA,mBAAgB;;;;;AAC1B","debugId":null}}]
+}
