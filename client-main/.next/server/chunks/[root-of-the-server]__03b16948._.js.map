@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 66, "column": 0}, "map": {"version":3,"sources":["file:///D:/Safenet/client-main/src/app/api/auth/token/route.ts"],"sourcesContent":["import { type NextRequest, NextResponse } from \"next/server\";\n\nexport async function GET(request: NextRequest) {\n  const token = request.cookies.get(\"token\")?.value ?? null;\n  if (!token) {\n    return NextResponse.json({ token: null }, { status: 401 });\n  }\n  return NextResponse.json({ token });\n}\n"],"names":[],"mappings":";;;AAAA;;AAEO,eAAe,IAAI,OAAoB;IAC5C,MAAM,QAAQ,QAAQ,OAAO,CAAC,GAAG,CAAC,UAAU,SAAS;IACrD,IAAI,CAAC,OAAO;QACV,OAAO,gIAAA,CAAA,eAAY,CAAC,IAAI,CAAC;YAAE,OAAO;QAAK,GAAG;YAAE,QAAQ;QAAI;IAC1D;IACA,OAAO,gIAAA,CAAA,eAAY,CAAC,IAAI,CAAC;QAAE;IAAM;AACnC","debugId":null}}]
+}
