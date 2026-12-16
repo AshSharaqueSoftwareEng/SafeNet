@@ -1,0 +1,11 @@
+ADMIN ACCOUNT:
+	admin@gmail.com
+	password123
+
+STUDENT (self)
+	student@gmail.com
+	password123
+
+ORGANIZATION
+	hello@ou.ac.lk
+	password123
