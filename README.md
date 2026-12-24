@@ -51,22 +51,6 @@ Students and remote interns face phishing, malicious websites, unsafe downloads 
 | **Automation** | Invitation and tracking-code emails, scan logging, Stripe subscription webhooks |
 | **Pro plan** | Analytics dashboards and CSV/PDF reports |
 
-## 📸 Screenshots
-
-### Landing page
-![SafeNet landing page](docs/screenshots/01-landing.png)
-
-### Sign in
-![Sign-in page with email and Google options](docs/screenshots/02-sign-in.png)
-
-### Public URL checker
-![URL checker showing six detection engines](docs/screenshots/03-url-checker.png)
-
-### System administrator dashboard
-![Administrator dashboard](docs/screenshots/04-admin-dashboard.png)
-
-### Organisation dashboard
-![Organisation overview dashboard](docs/screenshots/05-organisation-dashboard.png)
 
 ## 🏗 System Architecture
 
