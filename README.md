@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="SafeNet logo" width="96" />
+
 
 # SafeNet
 
