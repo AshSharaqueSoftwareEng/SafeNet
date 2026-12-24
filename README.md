@@ -7,9 +7,6 @@
        height="80" />
 </p>
  
- 
- 
- ![SafeNet Logo](./UI_Design_References/logo.png)
 
 # SafeNet
 
