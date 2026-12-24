@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///D:/Safenet/client-main/src/app/admin/page.tsx"],"sourcesContent":["import { redirect } from \"next/navigation\";\n\nconst DashboardPage = () => {\n  // Redirect to /admin/dashboard\n  redirect(\"/admin/dashboard\");\n  return null;\n};\n\nexport default DashboardPage;\n"],"names":[],"mappings":";;;AAAA;AAAA;;AAEA,MAAM,gBAAgB;IACpB,+BAA+B;IAC/B,CAAA,GAAA,qLAAA,CAAA,WAAQ,AAAD,EAAE;IACT,OAAO;AACT;uCAEe","debugId":null}}]
+}

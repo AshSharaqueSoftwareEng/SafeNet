@@ -1,0 +1,11 @@
+{
+  "pages": {},
+  "app": {
+    "[project]/src/app/dashboard/organization/page": [
+      "static/media/5b791183371e7043-s.p.9ad5ece5.woff2",
+      "static/media/47ffe33d88a9769a-s.p.3e0eca94.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pagesUsingSizeAdjust": false
+}

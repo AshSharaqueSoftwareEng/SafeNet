@@ -1,0 +1,70 @@
+{
+  "manifest_version": 3,
+  "name": "CyberGuard Pro",
+  "version": "5.0",
+  "description": "Real-time multi-engine threat detection, safe browsing, and cybersecurity tips.",
+
+  "permissions": [
+    "notifications",
+    "tabs",
+    "activeTab",
+    "storage",
+    "scripting",
+    "alarms",
+    "webNavigation",
+    "declarativeNetRequest",
+    "identity"
+  ],
+
+  "host_permissions": [
+    "<all_urls>",
+    "https://www.googleapis.com/*",
+    "http://localhost:8080/*",
+    "https://client-ozv9.onrender.com/*",
+    "https://server-lfiy.onrender.com/*"
+  ],
+
+  "oauth2": {
+    "client_id": "332534195799-6aqp3q6nu16fuo9ani3o2pvh30ji4efo.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/userinfo.email",
+      "https://www.googleapis.com/auth/userinfo.profile"
+    ]
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["shield.js"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["warning.html", "shield.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

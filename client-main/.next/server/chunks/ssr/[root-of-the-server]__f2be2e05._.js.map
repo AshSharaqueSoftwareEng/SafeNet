@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 13, "column": 0}, "map": {"version":3,"sources":["file:///D:/Safenet/client-main/src/components/providers.tsx"],"sourcesContent":["\"use client\";\nimport { ThemeProvider } from \"next-themes\";\n\nexport function Providers({ children }: { children: React.ReactNode }) {\n  return (\n    <ThemeProvider attribute=\"class\" defaultTheme=\"dark\" enableSystem={false}>\n      {children}\n    </ThemeProvider>\n  );\n}\n"],"names":[],"mappings":";;;;AACA;AADA;;;AAGO,SAAS,UAAU,EAAE,QAAQ,EAAiC;IACnE,qBACE,8OAAC,gJAAA,CAAA,gBAAa;QAAC,WAAU;QAAQ,cAAa;QAAO,cAAc;kBAChE;;;;;;AAGP","debugId":null}}]
+}
