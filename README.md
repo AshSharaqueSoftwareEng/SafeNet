@@ -29,10 +29,10 @@ Students and remote interns face phishing, malicious websites, unsafe downloads 
 
 **SafeNet** closes that gap with:
 
-- a **Chrome extension** that checks sites and warns users in real time,
-- a **web platform** where organisations manage students and follow their progress,
-- a **learning hub** with blogs, quizzes and security tips, and
-- an **AI assistant** and **live messaging** for guidance.
+- A **Chrome extension** that checks sites and warns users in real time,
+- A **web platform** where organisations manage students and follow their progress,
+- A **learning hub** with blogs, quizzes and security tips, and
+- An **AI assistant** and **live messaging** for guidance.
 
 **Target users:** students, interns, supervisors, organisation administrators, system administrators and public visitors.
 
