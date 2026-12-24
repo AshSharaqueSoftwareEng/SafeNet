@@ -38,7 +38,7 @@ Students and remote interns face phishing, malicious websites, unsafe downloads 
 
 **What makes it different:** detection, education and institutional oversight work together in one system.
 
-## ✨ Key Features
+## Key Features
 
 | Area | Features |
 |---|---|
@@ -69,7 +69,7 @@ Students and remote interns face phishing, malicious websites, unsafe downloads 
 ![Organisation overview dashboard](organisation-dashboard.png)
 
 
-## 🏗 System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TB
