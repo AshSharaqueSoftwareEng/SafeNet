@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" alt="SafeNet logo" width="96" />
+<img src="logo.png" alt="SafeNet logo" width="96" />
 
 # SafeNet
 
@@ -17,7 +17,7 @@
 ![LangGraph](https://img.shields.io/badge/LangGraph-AI%20assistant-1C3C3C?logo=langchain&logoColor=white)
 ![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)
 
-[Features](#-key-features) · [Screenshots](#-screenshots) · [Architecture](#-system-architecture) · [Setup](#-installation--setup) · [API](#-api-reference) · [Author](#-author)
+[Features](#-key-features) · [Screenshots](#-screenshots) · [Architecture](#-system-architecture) · [Setup](#%EF%B8%8F-installation--setup) · [API](#-api-reference) · [Author](#-author)
 
 </div>
 
@@ -54,19 +54,19 @@ Students and remote interns face phishing, malicious websites, unsafe downloads 
 ## 📸 Screenshots
 
 ### Landing page
-![SafeNet landing page](docs/screenshots/01-landing.png)
+![SafeNet landing page](01-landing.png)
 
 ### Sign in
-![Sign-in page with email and Google options](docs/screenshots/02-sign-in.png)
+![Sign-in page with email and Google options](02-sign-in.png)
 
 ### Public URL checker
-![URL checker showing six detection engines](docs/screenshots/03-url-checker.png)
+![URL checker showing six detection engines](03-url-checker.png)
 
 ### System administrator dashboard
-![Administrator dashboard](docs/screenshots/04-admin-dashboard.png)
+![Administrator dashboard](04-admin-dashboard.png)
 
 ### Organisation dashboard
-![Organisation overview dashboard](docs/screenshots/05-organisation-dashboard.png)
+![Organisation overview dashboard](05-organisation-dashboard.png)
 
 ## 🏗 System Architecture
 
@@ -439,12 +439,7 @@ Set each service's environment variables on the host, replace `localhost` URLs, 
 - LinkedIn: [mn-ahamed-ash-sharaque](https://www.linkedin.com/in/mn-ahamed-ash-sharaque-b308b0202/)
 - Email: [asharaque777@gmail.com](mailto:asharaque777@gmail.com)
 
-## 👥 Project Team
-
-SafeNet is a Group 13 final-year project (EEY6689), Bachelor of Software Engineering (Honours), The Open University of Sri Lanka: P. K. U. Devaki, H. D. S. Jayathissa, R. D. T. Sewmini, H. M. U. C. Bandara and M. N. Ash Sharaque.
 
 ## 📄 License & Acknowledgements
 
-No open-source license is currently granted. All rights are reserved by the project authors. Third-party libraries remain under their own licenses.
-
-With thanks to our supervisor **Dr. H.M.M. Caldera**, course coordinator **Dr. (Ms.) D.D.M. Ranasinghe**, and the providers of Google Safe Browsing, VirusTotal, crt.sh, RDAP and the open-source libraries used here.
+No open-source license is currently granted. All rights are reserved by the project author. Third-party libraries remain under their own licenses.
