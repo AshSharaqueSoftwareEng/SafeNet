@@ -25,16 +25,6 @@
 
 [Features](#-key-features) · [Screenshots](#-screenshots) · [Architecture](#-system-architecture) · [Setup](#%EF%B8%8F-installation--setup) · [API](#-api-reference) · [Author](#%E2%80%8D-author)
 
-
-<p align="center">
-  <a href="#key-features">Features</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#system-architecture">Architecture</a> ·
-  <a href="#installation--setup">Setup</a> ·
-  <a href="#api-reference">API</a> ·
-  <a href="#author">Author</a>
-</p>
-
 </div>
 
 ---
