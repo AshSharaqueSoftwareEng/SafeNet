@@ -6,7 +6,7 @@
 
 **Cybersecurity Awareness and Advisory System for Students and Interns**
 
-*Real-time protection while you browse. Learning that happens where the risk is.*
+*Real-Time Protection While You Browse. Learning That Happens Where The Risk Is.*
 
 ![Status](https://img.shields.io/badge/status-academic%20project-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -53,20 +53,21 @@ Students and remote interns face phishing, malicious websites, unsafe downloads 
 
 ## 📸 Screenshots
 
-### Landing page
+### Landing Page
 ![SafeNet landing page](01-landing.png)
 
-### Sign in
-![Sign-in page with email and Google options](02-sign-in.png)
-
-### Public URL checker
+### Public URL Checker
 ![URL checker showing six detection engines](03-url-checker.png)
 
-### System administrator dashboard
+### SignIn
+![Sign-in page with email and Google options](02-sign-in.png)
+
+### System Administrator Dashboard
 ![Administrator dashboard](04-admin-dashboard.png)
 
-### Organisation dashboard
+### Organisation Dashboard
 ![Organisation overview dashboard](05-organisation-dashboard.png)
+
 
 ## 🏗 System Architecture
 
@@ -107,7 +108,9 @@ flowchart TB
 **Backend:** Express in TypeScript, organised into routes, controllers, services, middleware and Zod validators.
 **Database:** PostgreSQL through Drizzle ORM, with pgvector for knowledge-base search.
 
-### Data flow: a scanned page
+
+
+### Data flow: Scanned Page
 
 ```mermaid
 sequenceDiagram
@@ -175,7 +178,7 @@ SafeNet/
 - Google OAuth credentials, Stripe test keys and an email provider
 - Google Chrome
 
-### 1. Clone and install
+### 1. Clone and Install
 
 ```bash
 git clone https://github.com/AshSharaqueSoftwareEng/SafeNet.git
@@ -186,7 +189,7 @@ cd SafeNet
 (cd ai-service-main && npm install)
 ```
 
-### 2. Configure environment variables
+### 2. Configure Environment Variables
 
 `server-main/.env`
 
@@ -244,7 +247,7 @@ npm run drizzle:push          # create tables
 npx tsx src/db/seed.ts        # seed Free and Pro plans
 ```
 
-### 4. Start the services
+### 4. Start The Services
 
 Use one terminal for each, from the repository root:
 
@@ -254,7 +257,7 @@ cd ai-service-main && npm run dev   # AI service → http://localhost:8080
 cd client-main && npm run dev       # Web app    → http://localhost:3000
 ```
 
-### 5. Load the extension
+### 5. Load The Extension
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. Click **Load unpacked** and select `tip-extention-main`.
