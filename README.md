@@ -54,19 +54,19 @@ Students and remote interns face phishing, malicious websites, unsafe downloads 
 ## 📸 Screenshots
 
 ### Landing Page
-![SafeNet landing page](landing.png)
+![SafeNet landing page](UI_Design_References/landing.png)
 
 ### Public URL Checker
-![URL checker showing six detection engines](url-checker.png)
+![URL checker showing six detection engines](UI_Design_References/url-checker.png)
 
 ### SignIn
-![Sign-in page with email and Google options](sign-in.png)
+![Sign-in page with email and Google options](UI_Design_References/sign-in.png)
 
 ### System Administrator Dashboard
-![Administrator dashboard](admin-dashboard.png)
+![Administrator dashboard](UI_Design_References/admin-dashboard.png)
 
 ### Organisation Dashboard
-![Organisation overview dashboard](organisation-dashboard.png)
+![Organisation overview dashboard](UI_Design_References/organisation-dashboard.png)
 
 
 ## System Architecture
