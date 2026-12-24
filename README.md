@@ -1,5 +1,14 @@
 <div align="center">
 
+ <p align="center">
+  <img src="./UI_Design_References/logo.png"
+       alt="SafeNet Logo"
+       width="80"
+       height="80" />
+</p>
+ 
+ 
+ 
  ![SafeNet Logo](./UI_Design_References/logo.png)
 
 # SafeNet
