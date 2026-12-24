@@ -23,7 +23,16 @@
 ![LangGraph](https://img.shields.io/badge/LangGraph-AI%20assistant-1C3C3C?logo=langchain&logoColor=white)
 ![Chrome](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)
 
-[Features](#-key-features) · [Screenshots](#-screenshots) · [Architecture](#-system-architecture) · [Setup](#%EF%B8%8F-installation--setup) · [API](#-api-reference) · [Author](#%E2%80%8D-author)
+```html
+<p align="center">
+  <a href="#key-features">Features</a> ·
+  <a href="#-screenshots">Screenshots</a> ·
+  <a href="#system-architecture">Architecture</a> ·
+  <a href="#%EF%B8%8F-installation--setup">Setup</a> ·
+  <a href="#-api-reference">API</a> ·
+  <a href="#%E2%80%8D-author">Author</a>
+</p>
+```
 
 </div>
 
