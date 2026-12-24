@@ -3,8 +3,8 @@
  <p align="center">
   <img src="./UI_Design_References/logo.png"
        alt="SafeNet Logo"
-       width="80"
-       height="80" />
+       width="100"
+       height="100" />
 </p>
  
 
